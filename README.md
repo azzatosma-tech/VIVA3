@@ -1,7 +1,7 @@
 Q6 - Kopitiam Ah Seng loyalty card
 2 classes, 9 methods and 1 constructor
 
-I made a menu where a customer can buy kopi, redeem free drinks, check
+Q6 is about a menu where a customer can buy kopi, redeem free drinks, check
 their card or exit. Each paid cup costs RM2.80 and earns one stamp.
 Every 8 stamps earn one free drink.
 
