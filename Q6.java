@@ -4,7 +4,7 @@ public class Q6 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.println("Welcome to Kopitiam Ah Seng!");
+        System.out.println("Welcome to Kopitiam Ah Seng Loyalty Card System");
         System.out.print("Enter your name: ");
         String name = input.nextLine();
         // Create the card once so it keeps its stamps between orders.
